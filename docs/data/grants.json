@@ -1,25 +1,6 @@
 {
- "generated_at": "2026-12-03T05:29:37Z",
+ "generated_at": "2026-12-04T05:22:42Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15482",
-   "identifier": "HORIZON-MISS-2025-CIT-SGA",
-   "title": "NetZeroCities ECT2: Enabling City Transformation 2",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-08-31",
-   "deadlines": [
-    "2026-12-03"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 8000000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-03"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16301",
    "identifier": "CREA-CULT-2025-COOP-UA-1",
@@ -59,25 +40,6 @@
    "next_deadline": "2026-12-08"
   },
   {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
-   "identifier": "EUBA-EFSA-2026-PLANTS-02",
-   "title": "Database on alternatives to pesticides (emergency authorisations)",
-   "type": "Grant topic",
-   "programme": "EU Bodies and Agencies (EUBA)",
-   "call": "EUBA-EFSA-2026-PLANTS-02",
-   "status": "Open",
-   "opening_date": "2026-10-06",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 500000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-08"
-  },
-  {
    "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862",
    "identifier": "EuropeAid/187862/DD/ACT/Multi",
    "title": "Estamos Juntos: joining forces for civic engagement Strengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
@@ -95,6 +57,25 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2026-12-08"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
+   "identifier": "EUBA-EFSA-2026-PLANTS-02",
+   "title": "Database on alternatives to pesticides (emergency authorisations)",
+   "type": "Grant topic",
+   "programme": "EU Bodies and Agencies (EUBA)",
+   "call": "EUBA-EFSA-2026-PLANTS-02",
+   "status": "Open",
+   "opening_date": "2026-10-06",
+   "deadlines": [
+    "2026-12-09"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 500000,
+   "first_seen": "",
+   "changed_on": "2026-12-04",
+   "change": "Deadline: 2026-12-08 -> 2026-12-09",
+   "next_deadline": "2026-12-09"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15985",
