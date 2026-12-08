@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:23:57Z",
+ "generated_at": "2026-12-08T05:22:15Z",
  "calls": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-JU-CHIPS-2026-SG-JAPAN",
@@ -4026,6 +4026,101 @@
    "next_deadline": "2027-02-18"
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "identifier": "INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "title": "Fixed Premium Auction for RFNBO hydrogen production",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-H2",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 500000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-18"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "identifier": "INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-H2",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 500000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-18"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "identifier": "INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-HEAT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 1000000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-18"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "identifier": "INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-HEAT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 1000000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-18"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "identifier": "INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-AUC-HEAT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-02-18"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 1000000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-18"
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EMFAF-2027-PIA-ScientificAdviceFisheries",
    "identifier": "EMFAF-2027-PIA-ScientificAdviceFisheries",
    "title": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
@@ -5081,7 +5176,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadlines": [
     "2027-03-11"
@@ -5089,8 +5184,8 @@
    "deadline_model": "single-stage",
    "budget": 2000000,
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-11"
   },
   {
@@ -5100,7 +5195,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadlines": [
     "2027-03-11"
@@ -5108,8 +5203,8 @@
    "deadline_model": "single-stage",
    "budget": 29000000,
    "first_seen": "2026-11-29",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-11"
   },
   {
@@ -5119,7 +5214,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadlines": [
     "2027-03-11"
@@ -5127,8 +5222,8 @@
    "deadline_model": "single-stage",
    "budget": 6000000,
    "first_seen": "2026-11-29",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-11"
   },
   {
@@ -5138,7 +5233,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadlines": [
     "2027-03-11"
@@ -5146,8 +5241,8 @@
    "deadline_model": "single-stage",
    "budget": 2000000,
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-11"
   },
   {
@@ -5157,7 +5252,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-WIDERA-2027-05",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadlines": [
     "2027-03-11"
@@ -5165,8 +5260,8 @@
    "deadline_model": "single-stage",
    "budget": 3000000,
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-08",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-11"
   },
   {
@@ -5454,6 +5549,26 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-03-18"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-SME",
+   "identifier": "INNOVFUND-2026-SME",
+   "title": "Innovation Fund 2026 – SME",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-SME",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-03-23",
+    "2027-09-23"
+   ],
+   "deadline_model": "multiple cut-off",
+   "budget": 200000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-03-23"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-05",
@@ -6400,6 +6515,101 @@
    "first_seen": "2026-12-01",
    "changed_on": "2026-12-03",
    "change": "Status: Forthcoming -> Open",
+   "next_deadline": "2027-04-22"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-MAR",
+   "identifier": "INNOVFUND-2026-MAR",
+   "title": "Innovation Fund 2026 – Maritime",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-MAR",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 200000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-22"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-CTM-CRM",
+   "identifier": "INNOVFUND-2026-NZT-CTM-CRM",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-NZT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 3300000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-22"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP",
+   "identifier": "INNOVFUND-2026-NZT-GENERAL-LSP",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-NZT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 3300000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-22"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "identifier": "INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-NZT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 3300000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-22"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS",
+   "identifier": "INNOVFUND-2026-NZT-PILOTS",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+   "type": "Grant topic",
+   "programme": "Innovation Fund (INNOVFUND)",
+   "call": "INNOVFUND-2026-NZT",
+   "status": "Open",
+   "opening_date": "2026-12-04",
+   "deadlines": [
+    "2027-04-22"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 3300000000,
+   "first_seen": "2026-12-08",
+   "changed_on": "",
+   "change": "",
    "next_deadline": "2027-04-22"
   },
   {
