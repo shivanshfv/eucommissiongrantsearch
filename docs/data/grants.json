@@ -1,63 +1,6 @@
 {
- "generated_at": "2026-12-08T05:22:15Z",
+ "generated_at": "2026-12-09T05:26:13Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-   "identifier": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-   "title": "International collaboration EU and Japan on semiconductors",
-   "type": "Grant topic",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-   "status": "Open",
-   "opening_date": "2026-07-07",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 5000000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-08"
-  },
-  {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862",
-   "identifier": "EuropeAid/187862/DD/ACT/Multi",
-   "title": "Estamos Juntos: joining forces for civic engagement Strengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
-   "type": "External action call",
-   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
-   "call": "187862",
-   "status": "Open",
-   "opening_date": "2026-10-22",
-   "deadlines": [
-    "2026-12-08"
-   ],
-   "deadline_model": "",
-   "budget": 1000000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-08"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
-   "identifier": "EUBA-EFSA-2026-PLANTS-02",
-   "title": "Database on alternatives to pesticides (emergency authorisations)",
-   "type": "Grant topic",
-   "programme": "EU Bodies and Agencies (EUBA)",
-   "call": "EUBA-EFSA-2026-PLANTS-02",
-   "status": "Open",
-   "opening_date": "2026-10-06",
-   "deadlines": [
-    "2026-12-09"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 500000,
-   "first_seen": "",
-   "changed_on": "2026-12-04",
-   "change": "Deadline: 2026-12-08 -> 2026-12-09",
-   "next_deadline": "2026-12-09"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15985",
    "identifier": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU",
@@ -502,6 +445,25 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2026-12-21"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
+   "identifier": "EUBA-EFSA-2026-PLANTS-02",
+   "title": "Database on alternatives to pesticides (emergency authorisations)",
+   "type": "Grant topic",
+   "programme": "EU Bodies and Agencies (EUBA)",
+   "call": "EUBA-EFSA-2026-PLANTS-02",
+   "status": "Open",
+   "opening_date": "2026-10-06",
+   "deadlines": [
+    "2026-12-22"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 500000,
+   "first_seen": "",
+   "changed_on": "2026-12-09",
+   "change": "Deadline: 2026-12-09 -> 2026-12-22",
+   "next_deadline": "2026-12-22"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801",
@@ -4146,7 +4108,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-EDU-2027-PEX-TEACH-ACA",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-09",
    "deadlines": [
     "2027-02-23"
@@ -4154,8 +4116,8 @@
    "deadline_model": "single-stage",
    "budget": 37500000,
    "first_seen": "2026-11-27",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-09",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-02-23"
   },
   {
@@ -5844,7 +5806,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-MSCA-2027-COFUND-01",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadlines": [
     "2027-04-06"
@@ -5852,8 +5814,8 @@
    "deadline_model": "single-stage",
    "budget": 51320085,
    "first_seen": "2026-11-29",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-09",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-04-06"
   },
   {
@@ -6448,7 +6410,7 @@
    "type": "Grant topic",
    "programme": "Justice Programme (JUST)",
    "call": "JUST-2027-JCOO",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-09",
    "deadlines": [
     "2027-04-21"
@@ -6456,8 +6418,8 @@
    "deadline_model": "single-stage",
    "budget": 5750000,
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-09",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-04-21"
   },
   {
@@ -6467,7 +6429,7 @@
    "type": "Grant topic",
    "programme": "Justice Programme (JUST)",
    "call": "JUST-2027-JCOO",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-09",
    "deadlines": [
     "2027-04-21"
@@ -6475,8 +6437,8 @@
    "deadline_model": "single-stage",
    "budget": 5750000,
    "first_seen": "2026-12-01",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-09",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-04-21"
   },
   {
