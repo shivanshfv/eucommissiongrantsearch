@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:26:13Z",
+ "generated_at": "2026-12-10T05:27:01Z",
  "calls": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15985",
@@ -5071,6 +5071,25 @@
    "first_seen": "2026-11-27",
    "changed_on": "2026-12-03",
    "change": "Status: Forthcoming -> Open",
+   "next_deadline": "2027-03-09"
+  },
+  {
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187405",
+   "identifier": "EuropeAid/187405/DH/ACT/Multi",
+   "title": "Support to Fundamental Freedoms and Independent Media through FFPA Partners",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "187405",
+   "status": "Open",
+   "opening_date": "2026-12-09",
+   "deadlines": [
+    "2027-03-09"
+   ],
+   "deadline_model": "",
+   "budget": 19500000,
+   "first_seen": "2026-12-10",
+   "changed_on": "",
+   "change": "",
    "next_deadline": "2027-03-09"
   },
   {
