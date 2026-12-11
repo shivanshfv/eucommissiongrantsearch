@@ -1,101 +1,6 @@
 {
- "generated_at": "2026-12-10T05:27:01Z",
+ "generated_at": "2026-12-11T21:58:48Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15985",
-   "identifier": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU",
-   "title": "European Joint Master’s Programme in Digital Society, Social Innovation and Global Citizenship (DIGISOC) DIGISOC Scholarship Programme Academic Year 2026/2027 Call for Application",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-04",
-   "deadlines": [
-    "2026-12-10"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 50000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-10"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16202",
-   "identifier": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-   "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027 – Universidad Rey Juan Carlos (URJC)",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-09-30",
-   "deadlines": [
-    "2026-12-10"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 15000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-10"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16181",
-   "identifier": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-   "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Incoming, Cycle 1 – Academic Year 2026/2027",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-15",
-   "deadlines": [
-    "2026-12-10"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 25000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-10"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-BIOHAW-01",
-   "identifier": "EUBA-EFSA-2026-BIOHAW-01",
-   "title": "Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products",
-   "type": "Grant topic",
-   "programme": "EU Bodies and Agencies (EUBA)",
-   "call": "EUBA-EFSA-2026-BIOHAW-01",
-   "status": "Open",
-   "opening_date": "2026-10-08",
-   "deadlines": [
-    "2026-12-10"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 300000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-10"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15803",
-   "identifier": "HORIZON-EIE-2023-CONNECT-03-01",
-   "title": "UNITE Open Call 2 for Joint Interregional Projects",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-09-10",
-   "deadlines": [
-    "2026-12-10"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 6000000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-10"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16281",
    "identifier": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
@@ -132,44 +37,6 @@
    "first_seen": "",
    "changed_on": "",
    "change": "",
-   "next_deadline": "2026-12-11"
-  },
-  {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187757",
-   "identifier": "EuropeAid/187757/DD/ACT/KH",
-   "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
-   "type": "External action call",
-   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
-   "call": "187757",
-   "status": "Open",
-   "opening_date": "2026-10-22",
-   "deadlines": [
-    "2026-12-11"
-   ],
-   "deadline_model": "",
-   "budget": 5993000,
-   "first_seen": "2026-11-26",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-11"
-  },
-  {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187975",
-   "identifier": "EuropeAid/187975/DD/ACT/ZM",
-   "title": "ROOTS Zambia - Rights, oversight and transparency for Zambia's sustainable development",
-   "type": "External action call",
-   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
-   "call": "187975",
-   "status": "Open",
-   "opening_date": "2026-10-23",
-   "deadlines": [
-    "2026-12-11"
-   ],
-   "deadline_model": "",
-   "budget": 6830000,
-   "first_seen": "",
-   "changed_on": "2026-12-01",
-   "change": "Deadline: 2026-12-08 -> 2026-12-11",
    "next_deadline": "2026-12-11"
   },
   {
@@ -862,7 +729,7 @@
    "next_deadline": "2027-01-11"
   },
   {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187909",
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187909",
    "identifier": "EuropeAid/187909/DD/ACT/CG",
    "title": "Une société civile engagée pour des villes résilientes et inclusives, des droits fondamentaux protégés et une faune préservée.",
    "type": "External action call",
@@ -875,7 +742,7 @@
    ],
    "deadline_model": "",
    "budget": 6062000,
-   "first_seen": "",
+   "first_seen": "2026-12-11",
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-01-11"
@@ -2016,7 +1883,7 @@
    "next_deadline": "2027-01-29"
   },
   {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187607",
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187607",
    "identifier": "EuropeAid/187607/DD/ACT/UZ",
    "title": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027",
    "type": "External action call",
@@ -2029,7 +1896,7 @@
    ],
    "deadline_model": "",
    "budget": 2123000,
-   "first_seen": "2026-12-03",
+   "first_seen": "2026-12-11",
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-01-29"
@@ -5844,7 +5711,7 @@
    "type": "Grant topic",
    "programme": "Horizon Europe (HORIZON)",
    "call": "HORIZON-MSCA-2027-COFUND-02",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-08",
    "deadlines": [
     "2027-04-06"
@@ -5852,8 +5719,8 @@
    "deadline_model": "single-stage",
    "budget": 51320085,
    "first_seen": "",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-11",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-04-06"
   },
   {
@@ -7500,6 +7367,44 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-07-13"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+   "identifier": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+   "title": "European Higher Education Area (EHEA)",
+   "type": "Grant topic",
+   "programme": "Erasmus (ERASMUS )",
+   "call": "ERASMUS-EDU-2026-NARIC-EHEA",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-16",
+   "deadlines": [
+    "2027-07-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 6000000,
+   "first_seen": "2026-12-11",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-07-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+   "identifier": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+   "title": "National Academic Recognition Information Centres (NARIC)",
+   "type": "Grant topic",
+   "programme": "Erasmus (ERASMUS )",
+   "call": "ERASMUS-EDU-2026-NARIC-EHEA",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-16",
+   "deadlines": [
+    "2027-07-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 3000000,
+   "first_seen": "2026-12-11",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-07-15"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17236",
