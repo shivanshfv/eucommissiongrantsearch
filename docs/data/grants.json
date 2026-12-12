@@ -1,63 +1,6 @@
 {
- "generated_at": "2026-12-11T21:58:48Z",
+ "generated_at": "2026-12-12T20:45:06Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16281",
-   "identifier": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-   "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Advanced Digital Skills Scholarships for International Mobility at University of Camerino (UNICAM), Cycle 1 – Academic Year 2026/2027",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-10",
-   "deadlines": [
-    "2026-12-11"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 10000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-11"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16201",
-   "identifier": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-   "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-15",
-   "deadlines": [
-    "2026-12-11"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 15000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-11"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16481",
-   "identifier": "HORIZON-MISS-2024-OCEAN-02-01",
-   "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-09",
-   "deadlines": [
-    "2026-12-11"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 1125000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-11"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721",
    "identifier": "CERV-2024-CITIZENS-VALUES",
