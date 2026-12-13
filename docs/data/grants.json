@@ -1,28 +1,6 @@
 {
- "generated_at": "2026-12-12T20:45:06Z",
+ "generated_at": "2026-12-13T19:57:02Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721",
-   "identifier": "CERV-2024-CITIZENS-VALUES",
-   "title": "Low threshold - Elérhető",
-   "type": "Cascade funding call",
-   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-19",
-   "deadlines": [
-    "2026-12-12",
-    "2027-02-12",
-    "2027-04-12",
-    "2027-06-12"
-   ],
-   "deadline_model": "multiple cut-off",
-   "budget": 265000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-12"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14601",
    "identifier": "CREA-CULT-2025-COOP-UA-1",
@@ -3033,6 +3011,28 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-02-11"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721",
+   "identifier": "CERV-2024-CITIZENS-VALUES",
+   "title": "Low threshold - Elérhető",
+   "type": "Cascade funding call",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-10-19",
+   "deadlines": [
+    "2026-12-12",
+    "2027-02-12",
+    "2027-04-12",
+    "2027-06-12"
+   ],
+   "deadline_model": "multiple cut-off",
+   "budget": 265000,
+   "first_seen": "",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-12"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188186PROSPECTSEN",
