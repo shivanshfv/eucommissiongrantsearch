@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:57:02Z",
+ "generated_at": "2026-12-14T22:41:35Z",
  "calls": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14601",
@@ -5074,6 +5074,25 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-03-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION",
+   "identifier": "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION",
+   "title": "Coordination and collaboration for deployment of proof of age attestations for minors across the EU",
+   "type": "Grant topic",
+   "programme": "Digital Europe Programme (DIGITAL)",
+   "call": "DIGITAL-2027-BESTUSE-KIDS-11",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-03-16"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 2500000,
+   "first_seen": "2026-12-14",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-03-16"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
