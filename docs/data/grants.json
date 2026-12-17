@@ -1,26 +1,6 @@
 {
- "generated_at": "2026-12-16T15:59:08Z",
+ "generated_at": "2026-12-17T11:41:56Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239",
-   "identifier": "HORIZON-EIT-2025-KIC-IBA-F",
-   "title": "Seedbed Venture Catalyst Call for Startups",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-11-06",
-   "deadlines": [
-    "2026-12-16",
-    "2027-01-27"
-   ],
-   "deadline_model": "multiple cut-off",
-   "budget": 480000,
-   "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-16"
-  },
   {
    "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
    "identifier": "EuropeAid/187897/DD/ACT/KG",
@@ -1580,6 +1560,26 @@
    "next_deadline": "2027-01-27"
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239",
+   "identifier": "HORIZON-EIT-2025-KIC-IBA-F",
+   "title": "Seedbed Venture Catalyst Call for Startups",
+   "type": "Cascade funding call",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-11-06",
+   "deadlines": [
+    "2026-12-16",
+    "2027-01-27"
+   ],
+   "deadline_model": "multiple cut-off",
+   "budget": 480000,
+   "first_seen": "2026-12-03",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-01-27"
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2027-FIP-01",
    "identifier": "EUBA-EFSA-2027-FIP-01",
    "title": "Support to the re-evaluation of approved food additives under Regulation (EU) No 257/2010",
@@ -2676,25 +2676,6 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2",
    "identifier": "ERASMUS-EDU-2027-CBHE-REGION-2",
    "title": "Capacity Building in Higher Education: Neighbourhood East",
-   "type": "Grant topic",
-   "programme": "Erasmus (ERASMUS )",
-   "call": "ERASMUS-EDU-2027-CBHE",
-   "status": "Open",
-   "opening_date": "2026-12-03",
-   "deadlines": [
-    "2027-02-09"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 106050000,
-   "first_seen": "2026-11-27",
-   "changed_on": "2026-12-03",
-   "change": "Status: Forthcoming -> Open",
-   "next_deadline": "2027-02-09"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-3",
-   "identifier": "ERASMUS-EDU-2027-CBHE-REGION-3",
-   "title": "Capacity Building in Higher Education: South Mediterranean",
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-EDU-2027-CBHE",
@@ -4648,7 +4629,7 @@
    "type": "Cascade funding call",
    "programme": "Horizon Europe (HORIZON)",
    "call": "",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-17",
    "deadlines": [
     "2027-03-04"
@@ -4656,8 +4637,8 @@
    "deadline_model": "single-stage",
    "budget": 86439583,
    "first_seen": "",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-17",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-04"
   },
   {
@@ -4762,7 +4743,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-SPORT-2027-CB",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-17",
    "deadlines": [
     "2027-03-09"
@@ -4770,8 +4751,8 @@
    "deadline_model": "single-stage",
    "budget": 2620000,
    "first_seen": "2026-11-28",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-17",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-09"
   },
   {
@@ -4781,7 +4762,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-SPORT-2027",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-17",
    "deadlines": [
     "2027-03-09"
@@ -4789,8 +4770,8 @@
    "deadline_model": "single-stage",
    "budget": 69243000,
    "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-17",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-09"
   },
   {
@@ -4800,7 +4781,7 @@
    "type": "Grant topic",
    "programme": "Erasmus (ERASMUS )",
    "call": "ERASMUS-SPORT-2027",
-   "status": "Forthcoming",
+   "status": "Open",
    "opening_date": "2026-12-17",
    "deadlines": [
     "2027-03-09"
@@ -4808,8 +4789,8 @@
    "deadline_model": "single-stage",
    "budget": 69243000,
    "first_seen": "2026-11-26",
-   "changed_on": "",
-   "change": "",
+   "changed_on": "2026-12-17",
+   "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-03-09"
   },
   {
@@ -5159,6 +5140,25 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-03-16"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT",
+   "identifier": "CERV-2027-CITIZENS-TOWN-NT",
+   "title": "Networks of Towns",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-CITIZENS-TOWN-NT",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadlines": [
+    "2027-03-17"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 13000000,
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-03-17"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DATA-03",
@@ -6820,6 +6820,101 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-05-12"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DISA",
+   "identifier": "CERV-2027-EQUAL-DISA",
+   "title": "Promoting the rights of persons with disabilities.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-05-20"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT",
+   "identifier": "CERV-2027-EQUAL-DIVERSITYMGT",
+   "title": "Promoting diversity management and inclusion in public and private sector workplaces.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-05-20"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-LGBTIQ",
+   "identifier": "CERV-2027-EQUAL-LGBTIQ",
+   "title": "Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-05-20"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RACI-DISC",
+   "identifier": "CERV-2027-EQUAL-RACI-DISC",
+   "title": "Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-05-20"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RESTRICTED",
+   "identifier": "CERV-2027-EQUAL-RESTRICTED",
+   "title": "Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination.",
+   "type": "Grant topic",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "CERV-2027-EQUAL",
+   "status": "Forthcoming",
+   "opening_date": "2026-12-22",
+   "deadlines": [
+    "2027-05-20"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 18200000,
+   "first_seen": "2026-12-17",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-05-20"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13301",
