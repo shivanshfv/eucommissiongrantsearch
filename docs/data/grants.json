@@ -1,25 +1,6 @@
 {
- "generated_at": "2026-12-17T11:41:56Z",
+ "generated_at": "2026-12-18T11:20:16Z",
  "calls": [
-  {
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187897",
-   "identifier": "EuropeAid/187897/DD/ACT/KG",
-   "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
-   "type": "External action call",
-   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
-   "call": "187897",
-   "status": "Open",
-   "opening_date": "2026-11-03",
-   "deadlines": [
-    "2026-12-18"
-   ],
-   "deadline_model": "",
-   "budget": 4122000,
-   "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-18"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16821",
    "identifier": "LIFE-2025-CET-EUCF",
@@ -56,6 +37,25 @@
    "first_seen": "",
    "changed_on": "2026-12-09",
    "change": "Deadline: 2026-12-09 -> 2026-12-22",
+   "next_deadline": "2026-12-22"
+  },
+  {
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187897",
+   "identifier": "EuropeAid/187897/DD/ACT/KG",
+   "title": "Support to Civil Society initiatives in the Kyrgyz Republic",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "187897",
+   "status": "Open",
+   "opening_date": "2026-11-03",
+   "deadlines": [
+    "2026-12-22"
+   ],
+   "deadline_model": "",
+   "budget": 4122000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
    "next_deadline": "2026-12-22"
   },
   {
@@ -2692,6 +2692,25 @@
    "next_deadline": "2027-02-09"
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-3",
+   "identifier": "ERASMUS-EDU-2027-CBHE-REGION-3",
+   "title": "Capacity Building in Higher Education: South Mediterranean",
+   "type": "Grant topic",
+   "programme": "Erasmus (ERASMUS )",
+   "call": "ERASMUS-EDU-2027-CBHE",
+   "status": "Open",
+   "opening_date": "2026-12-03",
+   "deadlines": [
+    "2027-02-09"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 106050000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-09"
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-5a",
    "identifier": "ERASMUS-EDU-2027-CBHE-REGION-5a",
    "title": "Capacity Building in Higher Education: Asia",
@@ -3801,6 +3820,25 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-02-18"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188213PROSPECTSEN",
+   "identifier": "EuropeAid/188213/DD/ACT/AL",
+   "title": "Support to Albania's EU Accession in Customs and Taxation",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "188213",
+   "status": "Open",
+   "opening_date": "2026-12-17",
+   "deadlines": [
+    "2027-02-19"
+   ],
+   "deadline_model": "",
+   "budget": 2000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-19"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EMFAF-2027-PIA-ScientificAdviceFisheries",
@@ -6255,6 +6293,367 @@
    "deadline_model": "multiple cut-off",
    "budget": 80000000,
    "first_seen": "",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-01",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-01",
+   "title": "Future Networks and Services Flagship",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 20000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-02",
+   "title": "Neuromorphic Communications",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-03",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-03",
+   "title": "Quantum Internet",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-04",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-04",
+   "title": "Electromagnetic Continuum innovations",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-05",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-05",
+   "title": "Wireless Communications",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 12000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-06",
+   "title": "Optical Connectivity for Massive AI",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 12000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-07",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-07",
+   "title": "Security and Resilience by Design for Sovereign Next-Generation Connected Digital Fabrics",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 12000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-08",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-08",
+   "title": "End-to-end AI-native Smart Networks and Services",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 13000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-09",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-B-09",
+   "title": "EU-Taiwan Cooperation on architectures and technologies for AI enhanced RAN",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 7000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-01",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-C-01",
+   "title": "Front End Module (FEM) for 6G – Phase 3",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-02",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-C-02",
+   "title": "Quantum Enhanced Connectivity",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-01",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-CSA-01",
+   "title": "SNS Operational CSA",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 5000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-02",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-CSA-02",
+   "title": "ITU-R IMT-2030 European Evaluation",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 1000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-01",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-01",
+   "title": "Network-Native Media Services: Enabling Real-Time Immersive Communications in 6G",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-02",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-02",
+   "title": "Smart Industry",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-03",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-03",
+   "title": "Non-Terrestrial Networks (NTN)",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 18000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-04",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-04",
+   "title": "Telco AI Platform. A sovereign and vendor-agnostic European telco edge platform",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 20000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-05",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-05",
+   "title": "ISAC for public policies",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "first_seen": "2026-12-18",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-04-15"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-06",
+   "identifier": "HORIZON-JU-SNS-2027-STREAM-D-06",
+   "title": "Quantum Safe Security Project",
+   "type": "Grant topic",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "HORIZON-JU-SNS-2027",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-14",
+   "deadlines": [
+    "2027-04-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 15000000,
+   "first_seen": "2026-12-18",
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-04-15"
