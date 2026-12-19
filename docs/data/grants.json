@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:20:16Z",
+ "generated_at": "2026-12-19T10:47:03Z",
  "calls": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16821",
@@ -2983,6 +2983,25 @@
    "next_deadline": "2027-02-12"
   },
   {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17884",
+   "identifier": "CERV-2024-CITIZENS-VALUES",
+   "title": "ProEuropeanValuesAT ReGranting 2027",
+   "type": "Cascade funding call",
+   "programme": "Citizens, Equality, Rights and Values programme (CERV)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-12-14",
+   "deadlines": [
+    "2027-02-14"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 850000,
+   "first_seen": "2026-12-19",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-14"
+  },
+  {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12447",
    "identifier": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU",
    "title": "TU Graz GreenChips-EDU Scholarship",
@@ -3070,6 +3089,25 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-02-14"
+  },
+  {
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188333",
+   "identifier": "EuropeAid/188333/DD/ACT/ET",
+   "title": "Supporting Peacebuilding, Transitional Justice, Gender Equality and Inclusive Political Leadership initiatives in Ethiopia",
+   "type": "External action call",
+   "programme": "EU External Action - Prospect (RELEX-PROSPECT)",
+   "call": "188333",
+   "status": "Open",
+   "opening_date": "2026-12-18",
+   "deadlines": [
+    "2027-02-15"
+   ],
+   "deadline_model": "",
+   "budget": 25280000,
+   "first_seen": "2026-12-19",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-15"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14704",
