@@ -1,25 +1,6 @@
 {
- "generated_at": "2026-12-22T12:42:42Z",
+ "generated_at": "2026-12-23T12:20:04Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02",
-   "identifier": "EUBA-EFSA-2026-PLANTS-02",
-   "title": "Database on alternatives to pesticides (emergency authorisations)",
-   "type": "Grant topic",
-   "programme": "EU Bodies and Agencies (EUBA)",
-   "call": "EUBA-EFSA-2026-PLANTS-02",
-   "status": "Open",
-   "opening_date": "2026-10-06",
-   "deadlines": [
-    "2026-12-22"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 500000,
-   "first_seen": "",
-   "changed_on": "2026-12-09",
-   "change": "Deadline: 2026-12-09 -> 2026-12-22",
-   "next_deadline": "2026-12-22"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801",
    "identifier": "CERV-2024-CITIZENS-VALUES",
