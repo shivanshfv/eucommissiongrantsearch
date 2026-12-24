@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:20:04Z",
+ "generated_at": "2026-12-24T12:29:02Z",
  "calls": [
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801",
@@ -4619,6 +4619,25 @@
    "first_seen": "",
    "changed_on": "2026-12-01",
    "change": "Status: Forthcoming -> Open",
+   "next_deadline": "2027-03-03"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17042",
+   "identifier": "HORIZON-CL6-2026-03-GOVERNANCE-06",
+   "title": "GeoCommons open call (2027-03G)",
+   "type": "Cascade funding call",
+   "programme": "Horizon Europe (HORIZON)",
+   "call": "",
+   "status": "Forthcoming",
+   "opening_date": "2027-01-03",
+   "deadlines": [
+    "2027-03-03"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 3600000,
+   "first_seen": "2026-12-24",
+   "changed_on": "",
+   "change": "",
    "next_deadline": "2027-03-03"
   },
   {
