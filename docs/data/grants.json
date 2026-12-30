@@ -1,25 +1,6 @@
 {
- "generated_at": "2026-12-29T13:32:57Z",
+ "generated_at": "2026-12-30T12:51:34Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17001",
-   "identifier": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU",
-   "title": "UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-10-29",
-   "deadlines": [
-    "2026-12-29"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 20000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-29"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13381",
    "identifier": "DIGITAL-2023-SKILLS-05-SPECIALEDU",
@@ -3069,6 +3050,25 @@
    "changed_on": "",
    "change": "",
    "next_deadline": "2027-02-14"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17905",
+   "identifier": "CREA-CULT-2024-MME",
+   "title": "GreenBeat Nexus - First Open Call for Projects",
+   "type": "Cascade funding call",
+   "programme": "Creative Europe Programme (CREA)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-12-15",
+   "deadlines": [
+    "2027-02-15"
+   ],
+   "deadline_model": "single-stage",
+   "budget": 1200000,
+   "first_seen": "2026-12-30",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-15"
   },
   {
    "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188333",
