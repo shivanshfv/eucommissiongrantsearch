@@ -1,105 +1,6 @@
 {
- "generated_at": "2026-12-31T13:08:06Z",
+ "generated_at": "2027-01-01T13:40:33Z",
  "calls": [
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13381",
-   "identifier": "DIGITAL-2023-SKILLS-05-SPECIALEDU",
-   "title": "AI4Gov-X Cascade Funding Call - first edition [AI4Gov-X-FSTP-CALL-01-2026]",
-   "type": "Cascade funding call",
-   "programme": "Digital Europe Programme (DIGITAL)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-05-01",
-   "deadlines": [
-    "2026-06-30",
-    "2026-08-31",
-    "2026-10-31",
-    "2026-12-31",
-    "2027-02-28"
-   ],
-   "deadline_model": "multiple cut-off",
-   "budget": 980774,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-31"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13328",
-   "identifier": "EURATOM-2021-ADHOC-IBA",
-   "title": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
-   "type": "Cascade funding call",
-   "programme": "Euratom Research and Training Programme (EURATOM)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-02-18",
-   "deadlines": [
-    "2026-12-31"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 10000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-31"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13327",
-   "identifier": "EURATOM-2021-ADHOC-IBA",
-   "title": "FuseNet Support of Master Students going on an internship abroad",
-   "type": "Cascade funding call",
-   "programme": "Euratom Research and Training Programme (EURATOM)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-02-18",
-   "deadlines": [
-    "2026-12-31"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 100000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-31"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13326",
-   "identifier": "EURATOM-2021-ADHOC-IBA",
-   "title": "FuseNet Support of Master Students in attending Educational Events",
-   "type": "Cascade funding call",
-   "programme": "Euratom Research and Training Programme (EURATOM)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-02-18",
-   "deadlines": [
-    "2026-12-31"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 25000,
-   "first_seen": "",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-31"
-  },
-  {
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16861",
-   "identifier": "HORIZON-JU-CBE-2024-CSA-01",
-   "title": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
-   "type": "Cascade funding call",
-   "programme": "Horizon Europe (HORIZON)",
-   "call": "",
-   "status": "Open",
-   "opening_date": "2026-11-01",
-   "deadlines": [
-    "2026-12-31"
-   ],
-   "deadline_model": "single-stage",
-   "budget": 280000,
-   "first_seen": "2026-12-03",
-   "changed_on": "",
-   "change": "",
-   "next_deadline": "2026-12-31"
-  },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11143",
    "identifier": "DIGITAL-2023-SKILLS-05-SPECIALEDU",
@@ -4314,6 +4215,29 @@
    "changed_on": "2026-11-26",
    "change": "Status: Forthcoming -> Open",
    "next_deadline": "2027-02-25"
+  },
+  {
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13381",
+   "identifier": "DIGITAL-2023-SKILLS-05-SPECIALEDU",
+   "title": "AI4Gov-X Cascade Funding Call - first edition [AI4Gov-X-FSTP-CALL-01-2026]",
+   "type": "Cascade funding call",
+   "programme": "Digital Europe Programme (DIGITAL)",
+   "call": "",
+   "status": "Open",
+   "opening_date": "2026-05-01",
+   "deadlines": [
+    "2026-06-30",
+    "2026-08-31",
+    "2026-10-31",
+    "2026-12-31",
+    "2027-02-28"
+   ],
+   "deadline_model": "multiple cut-off",
+   "budget": 980774,
+   "first_seen": "",
+   "changed_on": "",
+   "change": "",
+   "next_deadline": "2027-02-28"
   },
   {
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15982",
